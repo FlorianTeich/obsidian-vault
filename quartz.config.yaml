@@ -39,6 +39,16 @@ configuration:
         tertiary: "#84a59d"
         highlight: "rgba(143, 159, 169, 0.15)"
         textHighlight: "#b3aa0288"
+  fonts:
+    fontOrigin: local
+    header: Schibsted Grotesk
+    body: Source Sans Pro
+    code: IBM Plex Mono
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
 
 plugins:
   - source: "@quartz-community/note-properties"
@@ -48,8 +58,6 @@ plugins:
       includedProperties: [description, tags, aliases]
       excludedProperties: []
       hidePropertiesView: false
-      delimiters: ---
-      language: yaml
     order: 5
     layout:
       position: beforeBody
@@ -86,11 +94,6 @@ plugins:
     layout:
       position: right
       priority: 30
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -99,22 +102,8 @@ plugins:
     options:
       renderEngine: mathjax
     order: 80
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
-    options:
-      fontOrigin: local
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
-  - source: "@quartz-community/remove-draft"
-    enabled: true
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/content-page"
